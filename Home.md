@@ -1,3 +1,5 @@
-Welcome to the midTerm wiki!
-Team Name: nightJamm
-App Name: Transcribe
+# Welcome to the midTerm wiki!
+
+## Team Name: nightJamm
+
+## App Name: Transcribe
