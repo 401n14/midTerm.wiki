@@ -1,0 +1,4 @@
+* [Build a Command-Line Real-Time Chat App using SocketIO](https://blog.bitsrc.io/build-a-command-line-real-time-chat-app-using-socketio-f2e3553d6228)
+* [Build a Node.js-powered Chatroom Web App: Node, MongoDB and Socket](sitepoint.com/build-node-js-powered-chatroom-web-app-node-mongodb-socket/)
+* [Announcing WebSocket APIs in Amazon API Gateway](https://aws.amazon.com/blogs/compute/announcing-websocket-apis-in-amazon-api-gateway/)
+* [Creating a Chat App with Serverless, WebSockets, and Python: A Tutorial](https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f)
