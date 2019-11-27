@@ -1,0 +1,1 @@
+![Goal Whiteboard](https://github.com/401n14/midTerm/blob/morganreadme/images/goals.jpg)
