@@ -15,3 +15,5 @@
 **M**eron Sibani
 
 ## App Name: Transcribe
+### Presentation
+* [SlideShow](https://docs.google.com/presentation/d/15ow5rgDGAml0lVOO6alztdyVcdxiYiZAbBPTLCdzkL4/edit?usp=sharing)
